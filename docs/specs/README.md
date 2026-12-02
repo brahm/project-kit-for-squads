@@ -1,6 +1,6 @@
 # Specifications
 
-What an item of project-kit-squads must do, written before it is built, when
+What an item of project-kit-for-squads must do, written before it is built, when
 no reference already says it. A specification here is short: its job is to
 turn what the owner asked into sentences a test can check, and to bring
 out what nobody said.

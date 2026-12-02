@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 project-kit-squads contributors
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
 # SPDX-License-Identifier: Apache-2.0
 """Finds, indexes and checks what the project knows: the Second Brain of docs/brain.
 

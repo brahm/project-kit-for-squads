@@ -1,6 +1,6 @@
 # Lessons
 
-What went wrong in project-kit-squads, and the guard that now prevents it.
+What went wrong in project-kit-for-squads, and the guard that now prevents it.
 The rules of [AGENTS.md](../AGENTS.md) were born this way: a complication
 or a failure that the owner caught became a rule. This page keeps that
 going without the owner having to write the rule.
@@ -14,7 +14,6 @@ because something was not specified.
 
 | Id | Date | What went wrong | Cause | Guard | Status |
 | --- | --- | --- | --- | --- | --- |
-| L-001 | YYYY-MM-DD | Example: an item was called done without being compared with its reference | The check was by eye and was not recorded | Rule 14 of AGENTS.md and the `review` column of the inventory | guarded |
 
 | Column | Meaning |
 | --- | --- |

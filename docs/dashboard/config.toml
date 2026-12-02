@@ -1,9 +1,9 @@
 # Settings of scripts/dashboard.py. Everything else on the page is read
 # from the repository.
 
-title = "project-kit-squads dashboard"
-target = "the target of docs/goals.md"      # shown as "N of M items of <target>"
-repo = ""                            # owner/name on GitHub, or "" for none
+title = "project-kit-for-squads dashboard"
+target = "o modo time do Project Kit"      # shown as "N of M items of <target>"
+repo = "brahm/project-kit-for-squads"                            # owner/name on GitHub, or "" for none
 site = ""                                    # link in the footer, or ""
 timezone = "America/Sao_Paulo"
 language = "pt-BR"              # "en" or "pt-BR"; add others in LABELS
@@ -12,4 +12,4 @@ show_cost = false                            # true shows what the agent's token
 
 # One file of docs/inventory per track: file stem = label on the page.
 [tracks]
-main = "Main"
+squad = "Modo time"

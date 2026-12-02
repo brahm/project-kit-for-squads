@@ -1,7 +1,9 @@
-# SPDX-FileCopyrightText: 2026 project-kit-squads contributors
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
 # SPDX-License-Identifier: Apache-2.0
 phase	status	started	ended	track
-P0	in-progress	2026-12-02	-	-
-P1	not-started	-	-	-
-P2	not-started	-	-	-
-P3	not-started	-	-	-
+S0	not-started	-	-	-
+S1	not-started	-	-	-
+S2	not-started	-	-	-
+S3	not-started	-	-	-
+S4	not-started	-	-	-
+S5	not-started	-	-	-

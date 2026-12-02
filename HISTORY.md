@@ -1,6 +1,6 @@
-# project-kit-squads history
+# project-kit-for-squads history
 
-A short record of what is being done in project-kit-squads, newest first, for
+A short record of what is being done in project-kit-for-squads, newest first, for
 anyone visiting the repository. Each line is one change; the reasons and the
 details are in the [project log](docs/project-log.md), the
 [decisions](docs/decisions.md) and the pull requests, and the current state
@@ -14,5 +14,7 @@ on top.
 
 ## Changes since 0.0.0 (unreleased)
 
-* Added: The project rules, the documentation skeleton, the backlog
-  register and the progress dashboard.
+* Added: O Project Kit 1.17.0, com as regras, o esqueleto da
+  documentação, o registro de backlog e o painel de progresso.
+* Added: A análise do que muda para squads (docs/squad-kit.md), o
+  inventário do modo time e o roadmap em seis fases.

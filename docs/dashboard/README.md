@@ -1,6 +1,6 @@
 # Progress dashboard
 
-One page that says where project-kit-squads stands: items done per track and
+One page that says where project-kit-for-squads stands: items done per track and
 per phase, what was just done, what comes next, the backlog and the
 forecast. `scripts/dashboard.py` generates it from files of this
 repository, so nothing on it is typed by hand. The page is in

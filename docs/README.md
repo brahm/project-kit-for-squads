@@ -1,7 +1,7 @@
-# Documentation of project-kit-squads
+# Documentation of project-kit-for-squads
 
 Start here. These pages are written for a person who wants to understand
-and contribute to project-kit-squads, and for a coding agent working for that
+and contribute to project-kit-for-squads, and for a coding agent working for that
 person.
 
 | Page | Read it to know |
@@ -9,6 +9,7 @@ person.
 | [goals.md](goals.md) | What the project is trying to be, and the rules of its target |
 | [decisions.md](decisions.md) | Every decision of the project, and the ones each replaced |
 | [architecture.md](architecture.md) | The parts of the system, their boundaries and how data flows, with diagrams |
+| [squad-kit.md](squad-kit.md) | A análise do que muda no kit para squads: inventário, padrões e recomendações |
 | [roadmap.md](roadmap.md) | The phases, what each delivers, and how a phase is run and closed |
 | [verification.md](verification.md) | What the work is checked against, where, and how the result is recorded |
 | [engineering.md](engineering.md) | The defaults of design, code, tests, security and review that nobody should have to repeat |

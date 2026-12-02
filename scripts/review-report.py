@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 project-kit-squads contributors
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
 # SPDX-License-Identifier: Apache-2.0
 """Turns the result of the automatic review of a pull request into its comment.
 

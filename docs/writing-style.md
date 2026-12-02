@@ -1,7 +1,7 @@
 # Writing style
 
 How documentation, comments, commit messages, history lines and reports to
-the owner are written in project-kit-squads. The aim is text that a person
+the owner are written in project-kit-for-squads. The aim is text that a person
 reads once and understands, and that is still true a month later.
 
 Every piece of prose an agent writes ends with a pass of the

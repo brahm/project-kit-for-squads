@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 project-kit-squads contributors
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
 # SPDX-License-Identifier: Apache-2.0
 """Says where the project stands, in a few lines, for an agent starting a session.
 

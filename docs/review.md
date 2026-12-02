@@ -4,7 +4,7 @@
 # Review
 
 How a change (`open-code-review`) and the whole repository
-(`ponytail-audit`) are reviewed in project-kit-squads: like the senior
+(`ponytail-audit`) are reviewed in project-kit-for-squads: like the senior
 developer who will be paged when it breaks. Order of importance: correct,
 safe, holds under the expected load, tested, fast, lean. Lean still
 matters: every extra line must be read, tested and fixed later. The

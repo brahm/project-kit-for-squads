@@ -1,15 +1,20 @@
-# Goals of project-kit-squads
+# Goals of project-kit-for-squads
 
-*Set on YYYY-MM-DD. Each rule points to its entry in
+*Set on 2026-12-02. Each rule points to its entry in
 [decisions.md](decisions.md).*
 
-project-kit-squads is a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório.
+project-kit-for-squads é a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório.
 
 ## The target
 
-Say in one paragraph what "done" means, measurably: parity with a
-reference, a set of user stories, a specification. The inventory turns this
-paragraph into rows.
+O modo time do Project Kit: o mesmo kit, instalado uma vez num
+repositório, usado por 2 a 8 pessoas (D-005), em máquinas diferentes,
+cada uma com o agente de código que preferir, sem conflito de merge nos
+registros, com a garantia no CI (D-012) e com quem decide o quê escrito
+(D-006). Pronto quer dizer: todas as linhas `In` de
+[inventory/squad.tsv](inventory/squad.tsv) feitas, e o piloto da fase S5
+concluído sem atrito que não tenha virado lição. A análise que deu
+origem ao inventário está em [squad-kit.md](squad-kit.md) (D-001).
 
 ## The rules of the target
 
@@ -29,7 +34,9 @@ What the work is checked against, and where: see
 
 ## Technology and distribution
 
-Languages, frameworks, minimum versions, how it is shipped.
+A mesma do Project Kit: bash, Python 3.11 ou mais novo, `gh`, GitHub
+Actions e os arquivos de configuração de cada agente. O modo time é
+distribuído pelo mesmo `install.sh` (D-004).
 
 ## Documentation and code
 

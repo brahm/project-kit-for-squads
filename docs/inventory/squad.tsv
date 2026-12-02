@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
+# SPDX-License-Identifier: Apache-2.0
+id	area	item	scope	status	review	phase	note
+S-001	Pessoas	docs/team.md com membros, papéis, áreas, idioma e fuso; trocar 'owner' por papéis em AGENTS.md, skills e docs	In	Missing	-	S0	docs/squad-kit.md, modelo de pessoas
+S-002	Pessoas	scripts/team.py: valida team.md, gera CODEOWNERS e responde quem decide sobre um caminho	In	Missing	-	S0	-
+S-003	GitHub	Ruleset de time em setup-github.sh: 1 aprovação de outra pessoa, CODEOWNERS, sem bypass, squash, branch apagada	In	Missing	-	S0	D-007
+S-004	GitHub	install.sh --team recusa ou avisa sem rulesets (GitHub Free privado)	In	Missing	-	S0	D-007
+S-005	Garantia	Gate de revisão como check obrigatório no CI (review-recorded); hooks locais viram aviso	In	Missing	-	S0	-
+S-006	Máquinas	.gitattributes com eol=lf para texto e scripts	In	Missing	-	S0	Windows com autocrlf quebra bash
+S-007	Máquinas	Skills de .agents e .pi sem depender de symlink no Windows (conserto no join ou cópia checada no CI)	In	Missing	-	S0	-
+S-008	Convenções	Convenções de branch, commit e PR com trailers Agent e Requested-by, checadas no CI	In	Missing	-	S0	-
+S-009	Registros	Decisões como ADR, um arquivo por decisão, com status Proposed/Accepted/Superseded; índice gerado	In	Missing	-	S1	-
+S-010	Registros	scripts/ids.py next, check e renumber contra origin/main e PRs abertos	In	Missing	-	S1	-
+S-011	Registros	Fragmentos de HISTORY (changes/) e de project log (docs/log/), montados por scripts/fragments.py	In	Missing	-	S1	-
+S-012	Registros	merge=union para TSVs de append (inventário, backlog, lições, reviews, findings); coluna owner no backlog	In	Missing	-	S1	-
+S-013	Registros	Dashboard, snapshot e índices gerados só pelo CI após merge na main; check-records deixa de exigir --record	In	Missing	-	S1	-
+S-014	Registros	sessions.tsv fora do repositório por padrão; publicação agregada por pessoa é opt-in	In	Missing	-	S1	D-008
+S-015	Registros	Second Brain com dono por nota ou pasta; reescrita de nota alheia pede revisão do dono	In	Missing	-	S1	-
+S-016	Coordenação	Skill claim-work: issue atribuída e PR em rascunho como claim, checando sobreposição	In	Missing	-	S2	-
+S-017	Coordenação	Skill sync-with-main: rebase, conflitos de registros resolvidos por regra, checagens	In	Missing	-	S2	-
+S-018	Coordenação	scripts/overlap.py: PRs abertos que tocam os mesmos arquivos ou linhas do inventário	In	Missing	-	S2	-
+S-019	Coordenação	Skill handoff-work: nota de passagem entre pessoas ou agentes no PR	In	Missing	-	S2	-
+S-020	Coordenação	status.py mostra o estado do time: sobreposições, decisões Proposed da área, claims parados	In	Missing	-	S2	-
+S-021	Coordenação	docs/working-agreements.md: tamanho de PR, prazo de revisão, limite de trabalho em andamento	In	Missing	-	S2	-
+S-022	Decisões	Matriz de direitos de decisão por área em team.md; regra 3 de AGENTS.md reescrita	In	Missing	-	S3	D-006
+S-023	Decisões	Skill propose-decision; record-decision adaptada a ADR e matriz	In	Missing	-	S3	-
+S-024	Contratos	docs/contracts/ com esquemas versionados, dono e teste de contrato; check contracts no CI	In	Missing	-	S3	-
+S-025	Contratos	Skill change-contract com expand-contract e aviso aos consumidores	In	Missing	-	S3	-
+S-026	Engenharia	Padrões de trabalho em paralelo em engineering.md do modo time (fatias verticais, contract-first, expand-contract, trunk-based, flags, sem registros centrais, migrações por timestamp)	In	Missing	-	S3	-
+S-027	Skills	Skill review-peer-change para revisar o PR de outra pessoa	In	Missing	-	S3	-
+S-028	Skills	report-to-owner vira report-to-requester, no idioma de quem pediu; interview-owner vira interview-stakeholder	In	Missing	-	S3	-
+S-029	Máquinas	install.sh join: configura um membro e uma máquina sem tocar em arquivos versionados; skill join-project	In	Missing	-	S4	-
+S-030	Máquinas	Versões fixadas de Python, gh e ocr (.tool-versions ou mise) e devcontainer opcional	In	Missing	-	S4	-
+S-031	Máquinas	AGENTS.local.md e settings.local.json pessoais, gitignored, nunca contra AGENTS.md	In	Missing	-	S4	-
+S-032	Kit	update-from-template só por mantenedor do kit; check kit-version no CI	In	Missing	-	S4	-
+S-033	Kit	Matriz de paridade de agentes testada no CI do kit	In	Missing	-	S4	-
+S-034	GitHub	Revisão automática paga por chave de API da organização	In	Missing	-	S4	D-009
+S-035	Skills	write-setup-wizard separa passos do projeto e passos de cada membro	In	Missing	-	S4	-
+S-036	Piloto	Piloto com 2 ou 3 pessoas e agentes diferentes num projeto real por duas semanas; atritos viram lições	In	Missing	-	S5	-
+S-037	Kit	Skill release: compila fragmentos de HISTORY, tag e responsável	In	Missing	-	S5	-
+S-038	Escopo	Kit separado do Project Kit original	Out: substituído pelo modo time no mesmo kit	Missing	-	-	Mantido em registro (D-004)
+S-039	Escopo	Lock de arquivos ou claims commitados no repositório	Out: estado vivo fica em issues e PRs	Missing	-	-	Mantido em registro (D-011)

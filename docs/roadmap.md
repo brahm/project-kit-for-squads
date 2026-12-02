@@ -1,7 +1,7 @@
 # Roadmap
 
 The implementation plan for the target of [goals.md](goals.md), written on
-YYYY-MM-DD. The `phase` column of the [inventory](inventory/README.md)
+2026-12-02. The `phase` column of the [inventory](inventory/README.md)
 gives every item its phase.
 
 ## How a phase runs
@@ -31,12 +31,14 @@ and the estimate in days (or text, such as "In progress").
 
 | Phase | What it delivers | Inventory rows | Estimate (days) |
 | --- | --- | --- | --- |
-| **P0** Planning | Goals, decisions, inventory, architecture, this roadmap | - | 2 |
-| **P1** First release | ... | 3 | 5 |
-| **P2** Second release | ... | 2 | 5 |
-| **P3** Security audit | A standard security audit of the whole repository before the first public release, and its critical and high findings fixed | - | 1 |
+| **S0** Fundação | Papéis em team.md, ruleset de time, CODEOWNERS gerado, gate de revisão no CI, .gitattributes, skills sem symlink, convenções | 8 | 4 |
+| **S1** Registros sem conflito | ADRs, ids checados contra a main, fragmentos de HISTORY e log, merge=union, dashboard gerado pós-merge, sessões fora do repositório | 7 | 5 |
+| **S2** Coordenação | claim-work, sync-with-main, overlap.py, handoff-work, estado do time no status.py, acordos do time | 6 | 4 |
+| **S3** Decisões e contratos | Matriz de decisão, propose-decision, contratos versionados, padrões de paralelismo, revisão de PR alheio, relatórios por pessoa | 7 | 5 |
+| **S4** Agentes e máquinas | install.sh join, versões fixadas, arquivos pessoais, atualização do kit por mantenedor, paridade testada, custo da revisão | 7 | 4 |
+| **S5** Piloto | Duas semanas com 2 ou 3 pessoas e agentes diferentes num projeto real, e release | 2 | 10 |
 
-**Estimate: about N working days**, between LOW and HIGH. It is an
+**Estimate: about 32 working days**, between 25 and 45. It is an
 estimate, not a commitment, and each phase corrects it when it ends.
 
 A phase whose name begins with `Security audit` is a milestone that the

@@ -18,9 +18,18 @@ it. Rule 3 of [AGENTS.md](../AGENTS.md) draws the line.
 
 | Id | Date | Decision | Status |
 | --- | --- | --- | --- |
-| D-003 | YYYY-MM-DD | Example: what has no meaning on this platform is marked N/A ... | Current |
-| D-002 | YYYY-MM-DD | Example: out-of-scope items keep their row and their reason ... | Current |
-| D-001 | YYYY-MM-DD | The target is ... | Current |
+| D-012 | 2026-12-02 | A garantia do modo time fica no CI e nas regras do GitHub; hooks locais só avisam | Current (assumed, not contested) |
+| D-011 | 2026-12-02 | O estado vivo (quem está fazendo o quê) fica em issues e PRs do GitHub, não em arquivos do repositório | Current (assumed, not contested) |
+| D-010 | 2026-12-02 | O repositório deste projeto é em pt-BR; o que for levado ao brahm/project-kit será traduzido para inglês | Current (assumed, not contested) |
+| D-009 | 2026-12-02 | A revisão automática do modo time é paga por uma chave de API da organização, não pelo plano pessoal de um membro | Current (assumed, not contested) |
+| D-008 | 2026-12-02 | Métricas de sessão ficam fora do repositório; publicação agregada por pessoa é opt-in | Current (assumed, not contested) |
+| D-007 | 2026-12-02 | O modo time exige organização com GitHub Team ou repositório público, porque precisa de rulesets | Current (assumed, not contested) |
+| D-006 | 2026-12-02 | Um decisor de produto e donos por área técnica, registrados em docs/team.md | Current (assumed, not contested) |
+| D-005 | 2026-12-02 | O modo time é desenhado para squads de 2 a 8 pessoas | Current (assumed, not contested) |
+| D-004 | 2026-12-02 | A versão squad é um modo time do mesmo Project Kit, não um kit separado; o modo solo é um time de uma pessoa | Current (assumed, not contested) |
+| D-003 | 2026-12-02 | O que não tem sentido para um time de uma pessoa é marcado N/A no modo solo, e o inverso | Current |
+| D-002 | 2026-12-02 | Itens fora de escopo mantêm sua linha e seu motivo no inventário | Current |
+| D-001 | 2026-12-02 | O alvo é o modo time do Project Kit: várias pessoas, máquinas e agentes de código no mesmo repositório, com o inventário de docs/squad-kit.md feito e validado num piloto | Current |
 
 ## Replaced
 

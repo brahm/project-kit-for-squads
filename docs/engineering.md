@@ -1,6 +1,6 @@
 # Engineering standards
 
-The defaults of design, code, tests and safety in project-kit-squads. They
+The defaults of design, code, tests and safety in project-kit-for-squads. They
 answer the questions the owner should not have to answer again in every
 task. An agent applies them without being told; where a task needs
 something else, that is written in its [specification](specs/README.md).

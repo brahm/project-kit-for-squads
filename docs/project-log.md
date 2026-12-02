@@ -1,6 +1,6 @@
 # Project log
 
-The history of project-kit-squads from its first day, written to be read on
+The history of project-kit-for-squads from its first day, written to be read on
 its own: what was done, each decision with its reason, and what each
 decision led to. It is the source for posts about the project and for the
 project page, and the long form of [decisions.md](decisions.md), which
@@ -13,36 +13,58 @@ to [the timeline](#timeline) and, when a decision was taken or replaced, to
 
 Dates are the owner's local dates (America/Sao_Paulo).
 
-## project-kit-squads in one paragraph
+## project-kit-for-squads in one paragraph
 
-What it is, who makes it and how (for example: one person who decides and
-approves, with an AI model that writes the code, the tests and the
-documentation), and where it stands.
+O modo time do Project Kit, para squads que trabalham no mesmo
+repositório com pessoas, máquinas e agentes de código diferentes. Feito
+por Brahm, que decide e aprova, com agentes de código que escrevem o
+código, os testes e a documentação. Em 2026-12-02 está no planejamento.
 
 ## Why the project exists
 
-In the owner's words where they exist.
+Nas palavras do Brahm: evoluir o project kit que hoje foi feito para ser
+usado por uma única pessoa, em um único agente de código, em um único
+repositório, para passar a ser usado por várias pessoas diferentes, em
+máquinas diferentes, com agentes de código diferentes, todos usando o
+mesmo project kit no mesmo repositório.
 
 ## Timeline
 
-### YYYY-MM-DD: planning
+### 2026-12-02: planejamento
 
-- What was delivered, with its pull requests.
-- What was decided (D-001), in one line; the reason goes below.
-- What was left undone and the phase it moved to (B-001).
+- O kit 1.17.0 foi instalado e analisado peça por peça; o inventário do
+  que muda está em [squad-kit.md](squad-kit.md) e em
+  [inventory/squad.tsv](inventory/squad.tsv), com seis fases no roadmap.
+- Decidido o alvo (D-001) e assumidas, à espera de confirmação, as
+  decisões D-004 a D-012.
+- Nada ficou para trás.
 
 ## Decisions, with their reasons and consequences
 
-### D-001: the target (YYYY-MM-DD)
+### D-001: o alvo (2026-12-02)
 
-**Decision.** ...
+**Decision.** O modo time do Project Kit, pronto quando o inventário de
+squad-kit.md estiver feito e validado num piloto.
 
-**Why.** In the owner's words where they exist.
+**Why.** Pedido do Brahm: o kit de hoje assume uma pessoa, um agente e
+um repositório.
 
-**What followed.** The work it caused, what it ruled out.
+**What followed.** O inventário S-001 a S-039 e as fases S0 a S5.
 
-**Consequences.** What it cost or saved, added when they show, even weeks
-later.
+### D-004 a D-012: as escolhas assumidas (2026-12-02)
+
+**Decision.** Modo time no mesmo kit (D-004), squads de 2 a 8 (D-005),
+um decisor e donos de área (D-006), GitHub com rulesets (D-007),
+métricas de sessão opt-in (D-008), revisão paga pela organização
+(D-009), repositório em pt-BR (D-010), estado vivo no GitHub (D-011), CI
+como autoridade (D-012).
+
+**Why.** Cada uma tem o motivo na seção correspondente de
+[squad-kit.md](squad-kit.md). Em resumo: um segundo kit divergiria do
+primeiro; um arquivo commitado por claim exigiria escrever na main a
+cada hora; um hook local não protege quem não o tem.
+
+**What followed.** Todas esperam a confirmação do Brahm.
 
 ## What changed direction, and what it cost
 

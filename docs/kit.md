@@ -1,6 +1,6 @@
 # The agent kit of this project
 
-project-kit-squads was made from the agent project kit: the rules of
+project-kit-for-squads was made from the agent project kit: the rules of
 [AGENTS.md](../AGENTS.md), the skills, the scripts and the records they
 keep. This page says how the pieces fit, how they are fitted to the
 project, and how the project and the template stay in step.

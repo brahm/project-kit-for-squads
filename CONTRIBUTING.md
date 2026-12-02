@@ -1,4 +1,4 @@
-# Contributing to project-kit-squads
+# Contributing to project-kit-for-squads
 
 Thank you for looking. Read [docs/README.md](docs/README.md) first: it
 points to the goals, the architecture and the roadmap. Coding agents follow

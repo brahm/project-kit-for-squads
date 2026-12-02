@@ -1,7 +1,7 @@
-# SPDX-FileCopyrightText: 2026 project-kit-squads contributors
+# SPDX-FileCopyrightText: 2026 project-kit-for-squads contributors
 # SPDX-License-Identifier: Apache-2.0
 key	value	source
 baseline_date	2026-12-02	docs/roadmap.md, the day the plan was written
-days_low	10	docs/roadmap.md
-days_likely	12	docs/roadmap.md
-days_high	18	docs/roadmap.md
+days_low	25	docs/roadmap.md
+days_likely	32	docs/roadmap.md
+days_high	45	docs/roadmap.md

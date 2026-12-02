@@ -1,6 +1,6 @@
 # Architecture
 
-How project-kit-squads is built, for a person who will change it.
+How project-kit-for-squads is built, for a person who will change it.
 
 ## The parts
 

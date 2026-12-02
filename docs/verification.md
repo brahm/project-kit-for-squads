@@ -1,6 +1,6 @@
 # Verification
 
-What the work of project-kit-squads is checked against, where, and how the
+What the work of project-kit-for-squads is checked against, where, and how the
 result is recorded. "It looks right" is not a check.
 
 ## The references

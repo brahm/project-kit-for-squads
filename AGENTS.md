@@ -1,23 +1,12 @@
 # Instructions for coding agents
 
-You are working on project-kit-squads, a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório. Brahm owns
+You are working on project-kit-for-squads, a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório. Brahm owns
 the project: they decide, supervise and approve; you plan, write the code,
 the tests and the documentation. Read these rules before changing anything.
 They are short on purpose and point to the full pages in [docs](docs/README.md).
 
 This file is the single source of the rules. `CLAUDE.md` and the files of
 other agents only point here.
-
-<!-- kit:not-started begin -->
-## This project has not been started
-
-This repository was just made from the template. Before any other work,
-and without waiting to be asked, follow
-[the start-project skill](.claude/skills/start-project/SKILL.md), taking
-what the owner wrote as the brief. It fills the placeholders, plans the
-project, fits the rules, the skills and the checks to it, and deletes this
-section.
-<!-- kit:not-started end -->
 
 ## How the work is run
 

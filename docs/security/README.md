@@ -1,6 +1,6 @@
 # Security
 
-How the security of project-kit-squads is checked, and the register of what
+How the security of project-kit-for-squads is checked, and the register of what
 was found. The method is the skill
 [security-audit](../../.claude/skills/security-audit/SKILL.md); in
 security it prevails over [review.md](../review.md) and every other rule

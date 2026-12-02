@@ -1,4 +1,4 @@
-# The Second Brain of project-kit-squads
+# The Second Brain of project-kit-for-squads
 
 What the project knows, one note per subject, so that a person or an agent
 finds it in seconds instead of asking again or reading the whole
@@ -97,5 +97,5 @@ note was last made true.
 <!-- brain:index begin -->
 | Note | Summary | Tags | Updated |
 | --- | --- | --- | --- |
-| [Glossary](glossary.md) | The words of project-kit-squads: what each means here, and the word not to use for it. | vocabulary | 2026-12-02 |
+| [Glossary](glossary.md) | The words of project-kit-for-squads: what each means here, and the word not to use for it. | vocabulary | 2026-12-02 |
 <!-- brain:index end -->

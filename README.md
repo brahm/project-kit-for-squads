@@ -1,6 +1,6 @@
-# project-kit-squads
+# project-kit-for-squads
 
-project-kit-squads is a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório.
+project-kit-for-squads is a versão do Project Kit para squads: várias pessoas, máquinas e agentes de código no mesmo repositório.
 
 ## Status
 
